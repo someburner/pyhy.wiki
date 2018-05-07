@@ -1,4 +1,4 @@
-# kx (Key Exchange)
+# Overview
 
 For `N`-type, usage is the same as libhydrogen. `KK` and `XX` may optionally use wrapper classes to help keep track of things, and also to further prevent misuse beyond what libhydrogen's already hard to misuse API.
 
