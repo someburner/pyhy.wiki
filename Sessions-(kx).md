@@ -4,6 +4,8 @@ For `N`-type, usage is the same as libhydrogen. `KK` and `XX` may optionally use
 
 See [Getting Started](https://github.com/someburner/pyhy/wiki/Getting-Started) first if you haven't already.
 
+The [demo](https://github.com/someburner/pyhy/tree/master/demo) directory has a working example for all three types.
+
 ## N type
 
 ```py
